@@ -1,0 +1,24 @@
+{
+  "name": "ezshop",
+  "version": "1.0.0",
+  "description": "Ecommerce App",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jasir1/ezshop.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Jasir1/ezshop/issues"
+  },
+  "homepage": "https://github.com/Jasir1/ezshop#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
