@@ -6,6 +6,8 @@ app.get('/', (req, res) => {
   res.send('Welcome to EzShop from Admin!');
 });
 
-app.listen(port, () => {
+const server = app.listen(port, () => {
   console.log(`Server is running on port ${port}`);
 });
+
+module.exports = {app, server};
